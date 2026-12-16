@@ -1,6 +1,6 @@
 # Frontend — LexoTerm Tools · Wörterbuchkonsistenzprüfung
 
-React 19 + Vite + TypeScript. Design nach `pdl-lt-design/design_handoff_tools`
+React 19 + Vite + TypeScript. Design nach `pdl-lib-design/design_handoff_tools`
 (Tokens in `src/styles/tokens.css`, Workbench-Layout, ab ≤640px gestapelte
 Mobil-Ansicht).
 
