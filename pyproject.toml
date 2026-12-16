@@ -1,6 +1,7 @@
 [project]
 name = "pdl-lt-dictconsistency"
 version = "0.1.0"
+license = "CC-BY-4.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"

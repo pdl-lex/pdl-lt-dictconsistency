@@ -41,3 +41,9 @@ Prüf-Endpunkte akzeptieren nur Verzeichnisse unterhalb dieser Wurzel(n)
 sowie Upload-Sessions (403 sonst). Mehrere Wurzeln sind per `:` trennbar
 (`docker run -e LT_DATA_ROOTS=/a:/b …`); ohne die Variable — z. B. in der
 lokalen Entwicklung — gibt es keine Beschränkung.
+
+## Lizenz
+
+Quellcode und Dokumentation: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
+© 2026 Wolfgang Huang, Bayerische Akademie der Wissenschaften.
+Ausnahmen (Daten, Logo, Fremdkomponenten) stehen in [`LICENSE`](LICENSE) und [`THIRD_PARTY.md`](THIRD_PARTY.md).
