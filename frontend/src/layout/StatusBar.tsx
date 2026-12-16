@@ -28,6 +28,7 @@ export function StatusBar() {
       <span style={{ padding: '0 12px', color: 'var(--lt-fg-4)' }}>
         <Kbd>{kc('K')}</Kbd> Befehle
       </span>
+      <span style={{ padding: '0 10px', color: 'var(--lt-fg-4)', borderLeft: '1px solid var(--lt-line-1)' }}>v{__APP_VERSION__}</span>
     </footer>
   )
 }
