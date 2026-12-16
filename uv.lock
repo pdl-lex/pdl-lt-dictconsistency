@@ -406,7 +406,7 @@ wheels = [
 ]
 
 [[package]]
-name = "pdl-ltlabtools-dictconsistency"
+name = "pdl-lt-dictconsistency"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
