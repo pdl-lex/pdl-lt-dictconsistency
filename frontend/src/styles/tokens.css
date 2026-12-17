@@ -75,6 +75,9 @@
   --lt-pad-x: 18px;
   --lt-gap:   16px;
   --lt-text-base: 14px;
+
+  /* Native Bedienelemente (Scrollbalken, Formularfelder) passend zum Theme */
+  color-scheme: light;
 }
 
 /* Density variants ------------------------------------------------- */
@@ -130,6 +133,8 @@
   --lt-shadow-1: 0 1px 0 rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.03);
   --lt-shadow-2: 0 2px 6px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.04);
   --lt-shadow-pop: 0 10px 30px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.05);
+
+  color-scheme: dark;
 }
 
 /* Base ------------------------------------------------------------- */
